@@ -1,0 +1,47 @@
+# --- Python 虚拟环境 ---
+# 常见的虚拟环境命名习惯
+.venv/
+venv/
+ENV/
+env/
+bin/
+include/
+lib/
+share/
+pyvenv.cfg
+
+# --- Python 编译缓存 ---
+__pycache__/
+*.py[cod]
+*$py.class
+
+# --- 依赖打包相关 ---
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+dist/
+build/
+
+# --- 环境变量与私密信息 ---
+# 包含数据库密码、API Key 的文件严禁上传
+.env
+.flaskenv
+*.local
+
+# --- 常见 IDE 与 编辑器设置 ---
+# PyCharm
+.idea/
+# VS Code
+.vscode/
+# Jupyter Notebook 检查点
+.ipynb_checkpoints
+
+# --- 操作系统临时文件 ---
+.DS_Store
+Thumbs.db
+
+# --- 单元测试与覆盖率 ---
+.pytest_cache/
+.coverage
+htmlcov/

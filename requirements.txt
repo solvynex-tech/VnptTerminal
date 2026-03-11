@@ -1,0 +1,12 @@
+# Core numerical/runtime dependencies
+numpy
+
+# vn.py framework
+vnpy
+
+# Desktop UI
+PySide6
+
+# Optional gateway SDKs
+futu-api
+tqsdk

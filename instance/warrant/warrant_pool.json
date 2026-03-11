@@ -1,0 +1,362 @@
+[
+  {
+    "code": "HK.00001",
+    "call_count": 19,
+    "put_count": 7
+  },
+  {
+    "code": "HK.00005",
+    "call_count": 97,
+    "put_count": 49
+  },
+  {
+    "code": "HK.00016",
+    "call_count": 24,
+    "put_count": 3
+  },
+  {
+    "code": "HK.00020",
+    "call_count": 26,
+    "put_count": 8
+  },
+  {
+    "code": "HK.00027",
+    "call_count": 28,
+    "put_count": 6
+  },
+  {
+    "code": "HK.00175",
+    "call_count": 40,
+    "put_count": 11
+  },
+  {
+    "code": "HK.00241",
+    "call_count": 27,
+    "put_count": 2
+  },
+  {
+    "code": "HK.00268",
+    "call_count": 30,
+    "put_count": 3
+  },
+  {
+    "code": "HK.00285",
+    "call_count": 23,
+    "put_count": 2
+  },
+  {
+    "code": "HK.00293",
+    "call_count": 17,
+    "put_count": 2
+  },
+  {
+    "code": "HK.00300",
+    "call_count": 9,
+    "put_count": 1
+  },
+  {
+    "code": "HK.00354",
+    "call_count": 14,
+    "put_count": 1
+  },
+  {
+    "code": "HK.00358",
+    "call_count": 74,
+    "put_count": 18
+  },
+  {
+    "code": "HK.00388",
+    "call_count": 102,
+    "put_count": 24
+  },
+  {
+    "code": "HK.00700",
+    "call_count": 283,
+    "put_count": 83
+  },
+  {
+    "code": "HK.00762",
+    "call_count": 17,
+    "put_count": 1
+  },
+  {
+    "code": "HK.00857",
+    "call_count": 33,
+    "put_count": 6
+  },
+  {
+    "code": "HK.00883",
+    "call_count": 25,
+    "put_count": 9
+  },
+  {
+    "code": "HK.00939",
+    "call_count": 47,
+    "put_count": 9
+  },
+  {
+    "code": "HK.00941",
+    "call_count": 45,
+    "put_count": 5
+  },
+  {
+    "code": "HK.00981",
+    "call_count": 146,
+    "put_count": 52
+  },
+  {
+    "code": "HK.00992",
+    "call_count": 62,
+    "put_count": 8
+  },
+  {
+    "code": "HK.01024",
+    "call_count": 91,
+    "put_count": 41
+  },
+  {
+    "code": "HK.01093",
+    "call_count": 49,
+    "put_count": 2
+  },
+  {
+    "code": "HK.01138",
+    "call_count": 24,
+    "put_count": 1
+  },
+  {
+    "code": "HK.01177",
+    "call_count": 28,
+    "put_count": 1
+  },
+  {
+    "code": "HK.01211",
+    "call_count": 124,
+    "put_count": 43
+  },
+  {
+    "code": "HK.01299",
+    "call_count": 75,
+    "put_count": 33
+  },
+  {
+    "code": "HK.01347",
+    "call_count": 106,
+    "put_count": 36
+  },
+  {
+    "code": "HK.01357",
+    "call_count": 24,
+    "put_count": 1
+  },
+  {
+    "code": "HK.01378",
+    "call_count": 19,
+    "put_count": 1
+  },
+  {
+    "code": "HK.01398",
+    "call_count": 26,
+    "put_count": 5
+  },
+  {
+    "code": "HK.01772",
+    "call_count": 49,
+    "put_count": 10
+  },
+  {
+    "code": "HK.01801",
+    "call_count": 22,
+    "put_count": 3
+  },
+  {
+    "code": "HK.01810",
+    "call_count": 236,
+    "put_count": 57
+  },
+  {
+    "code": "HK.01928",
+    "call_count": 36,
+    "put_count": 6
+  },
+  {
+    "code": "HK.02015",
+    "call_count": 41,
+    "put_count": 10
+  },
+  {
+    "code": "HK.02018",
+    "call_count": 27,
+    "put_count": 8
+  },
+  {
+    "code": "HK.02020",
+    "call_count": 23,
+    "put_count": 1
+  },
+  {
+    "code": "HK.02196",
+    "call_count": 16,
+    "put_count": 1
+  },
+  {
+    "code": "HK.02228",
+    "call_count": 34,
+    "put_count": 1
+  },
+  {
+    "code": "HK.02238",
+    "call_count": 5,
+    "put_count": 1
+  },
+  {
+    "code": "HK.02259",
+    "call_count": 34,
+    "put_count": 9
+  },
+  {
+    "code": "HK.02269",
+    "call_count": 36,
+    "put_count": 3
+  },
+  {
+    "code": "HK.02318",
+    "call_count": 78,
+    "put_count": 36
+  },
+  {
+    "code": "HK.02382",
+    "call_count": 32,
+    "put_count": 5
+  },
+  {
+    "code": "HK.02388",
+    "call_count": 14,
+    "put_count": 1
+  },
+  {
+    "code": "HK.02600",
+    "call_count": 40,
+    "put_count": 5
+  },
+  {
+    "code": "HK.02628",
+    "call_count": 71,
+    "put_count": 45
+  },
+  {
+    "code": "HK.02899",
+    "call_count": 64,
+    "put_count": 21
+  },
+  {
+    "code": "HK.03690",
+    "call_count": 163,
+    "put_count": 69
+  },
+  {
+    "code": "HK.03750",
+    "call_count": 83,
+    "put_count": 30
+  },
+  {
+    "code": "HK.03888",
+    "call_count": 19,
+    "put_count": 2
+  },
+  {
+    "code": "HK.03968",
+    "call_count": 20,
+    "put_count": 5
+  },
+  {
+    "code": "HK.03988",
+    "call_count": 33,
+    "put_count": 3
+  },
+  {
+    "code": "HK.03993",
+    "call_count": 35,
+    "put_count": 6
+  },
+  {
+    "code": "HK.06060",
+    "call_count": 17,
+    "put_count": 2
+  },
+  {
+    "code": "HK.06181",
+    "call_count": 34,
+    "put_count": 8
+  },
+  {
+    "code": "HK.06862",
+    "call_count": 27,
+    "put_count": 1
+  },
+  {
+    "code": "HK.06969",
+    "call_count": 26,
+    "put_count": 1
+  },
+  {
+    "code": "HK.09618",
+    "call_count": 49,
+    "put_count": 18
+  },
+  {
+    "code": "HK.09626",
+    "call_count": 27,
+    "put_count": 13
+  },
+  {
+    "code": "HK.09660",
+    "call_count": 24,
+    "put_count": 1
+  },
+  {
+    "code": "HK.09866",
+    "call_count": 32,
+    "put_count": 7
+  },
+  {
+    "code": "HK.09868",
+    "call_count": 34,
+    "put_count": 12
+  },
+  {
+    "code": "HK.09880",
+    "call_count": 38,
+    "put_count": 1
+  },
+  {
+    "code": "HK.09888",
+    "call_count": 88,
+    "put_count": 34
+  },
+  {
+    "code": "HK.09926",
+    "call_count": 31,
+    "put_count": 1
+  },
+  {
+    "code": "HK.09961",
+    "call_count": 53,
+    "put_count": 19
+  },
+  {
+    "code": "HK.09988",
+    "call_count": 333,
+    "put_count": 132
+  },
+  {
+    "code": "HK.09992",
+    "call_count": 149,
+    "put_count": 68
+  },
+  {
+    "code": "HK.09999",
+    "call_count": 35,
+    "put_count": 8
+  }
+]
